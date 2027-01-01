@@ -1,0 +1,6 @@
+BaleLAN 0.1 preview • Independent companion code
+Windows: .NET 10 SDK. Run dotnet publish BaleLAN.csproj -c Release -o publish. Place the original bale-vpn-gui-windows-x86_64.exe v2.1.2 alongside as BaleVPN.exe. Include upstream and runtime notices.
+Android: JDK 21, API 34 android.jar, aapt2 8.5.2-11315950, dalvik-dx 14.0.0_r21 as dx.jar, apksig 8.5.2 as apksig.jar. From Android run bash build.sh. Sign unsigned.apk with your own Android release key using apksigner. Sign.java documents preview signing. Check.java tests address validation using javac -cp classes:android.jar -d . Check.java and java -ea -cp .:classes:android.jar org.balelan.guide.Check.
+Both guest templates are identical. Validate with sing-box check -c guest.json using 1.14.13.
+Original BaleVPN https://github.com/kookoo1sabzy/BaleVPN/tree/v2.1.2
+The upstream clients are unchanged. No signing secrets, user profiles or account information are included.

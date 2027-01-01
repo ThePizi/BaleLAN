@@ -1,0 +1,7 @@
+Independent testing preview. No affiliation with Bale, BaleVPN or SagerNet.
+BaleVPN v2.1.2 and license: https://github.com/kookoo1sabzy/BaleVPN/releases/tag/v2.1.2
+sing-box is a separate download: https://github.com/SagerNet/sing-box/releases/tag/v1.14.13
+
+This is not an anonymity service. Bale can associate both accounts. The project warns that QUIC peer certificates are not authenticated. The LAN proxy adds no authentication or encryption. Only use trusted networks with everyone's consent. The internet exit is attributed to the server. Keep application encryption and HTTPS checks enabled. Hosts, guests and relays may face serious risks. In Iran, authorities have threatened VPN users with prosecution. Consider the risk before installing or sharing.
+
+Test with non-sensitive data. These builds have not completed live-device or leak testing. Never assume a disconnected VPN blocks ordinary internet. Keep keys, account data and private profiles out of distributed packages.

@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.balelan.guide" android:versionCode="1" android:versionName="0.1-preview">
+<uses-sdk android:minSdkVersion="24" android:targetSdkVersion="35"/>
+<queries><package android:name="ai.bale.proxy"/><package android:name="io.nekohasekai.sfa"/></queries>
+<application android:label="BaleLAN Setup" android:allowBackup="false" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+<activity android:name=".Home" android:exported="true" android:windowSoftInputMode="adjustResize"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity></application></manifest>

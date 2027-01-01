@@ -1,0 +1,19 @@
+BaleLAN   /   Android • 0.1 testing preview
+Extract this ZIP on your phone. Install only what you need.
+BaleVpn-release.apk is the original BaleVPN 2.1.2 for ARM phones running Android 7+. BaleLAN-Setup.apk is our separately signed setup companion. It needs no internet, VPN or root permission. Confirm the filenames and publisher before installing. Restore your previous install-source settings afterward.
+
+HOST  •  You have a friend with internet
+Install BaleVpn-release.apk. Sign in. Both people must have each other in Bale contacts. Your friend selects Server and approves you. Choose Client, select your friend and start VPN. Approve the Android VPN prompt. The VPN covers the host phone. To offer guest access, enable SOCKS5 proxy on a trusted private network. Give the displayed Wi-Fi IPv4 address and port to your guest. Anyone who can reach the proxy can use it. Turn SOCKS5 off after use. On a hotspot the correct host address may be the gateway shown in the guest Wi-Fi details. Some phones isolate clients.
+
+GUEST  •  You want device-wide TCP access
+1. Join the same trusted Wi-Fi. Install BaleLAN-Setup.apk. The guest does not need a Bale account.
+2. Enter the host IP and port. Tap Save guest profile. Choose a local folder.
+3. Open or get sing-box for Android. Use SFA-1.14.13-universal.apk from https://github.com/SagerNet/sing-box/releases/tag/v1.14.13 if compatible. This third-party app is separate. Download it before an outage.
+4. In sing-box, import BaleLAN.json as a local profile. Select it, start it and allow the VPN. Android normally runs one VPN per user. Do not replace an essential existing VPN. If the host address changes, regenerate the file and replace the old profile.
+5. Disable mobile data for testing. Check the exit with your host and try a fresh page after the host stops sharing. Check for direct fallback. Stop the VPN in sing-box when finished.
+
+Stock Android hotspot alone does not guarantee VPN sharing. No root changes are included. Guests use the profile once per device, not once per app. Only IPv4 TCP is supported through this proxy. Calls and games may fail. See SAFETY.txt.
+
+فارسی
+میزبان برنامهٔ اصلی BaleVpn-release.apk را نصب می‌کند. پس از ورود و اتصال به سرور دوست خود، در شبکهٔ خصوصی گزینهٔ SOCKS5 را روشن کنید. نشانی محلی و پورت را فقط به افراد مورد اعتماد بدهید. پس از پایان کار گزینه را خاموش کنید.
+مهمان به همان شبکه وصل می‌شود و BaleLAN-Setup.apk را نصب می‌کند. نشانی و پورت میزبان را وارد کنید و فایل را ذخیره کنید. در برنامهٔ sing-box فایل BaleLAN.json را به‌عنوان پروفایل محلی وارد و فعال کنید. مهمان حساب بله لازم ندارد. اتصال به هات‌اسپات به‌تنهایی کافی نیست. برای آزمایش، اینترنت سیم‌کارت را خاموش کنید و مطمئن شوید که پس از قطع میزبان، مسیر مستقیم جایگزین نمی‌شود.

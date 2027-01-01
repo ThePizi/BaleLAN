@@ -1,0 +1,7 @@
+{
+  "log":{"level":"warn"},
+  "dns":{"servers":[{"type":"tcp","tag":"remote","server":"1.1.1.1","detour":"bale"}],"strategy":"ipv4_only"},
+  "inbounds":[{"type":"tun","tag":"guest","address":["172.29.221.1/30","fdab:ce00:221::1/126"],"auto_route":true,"strict_route":true,"mtu":1400}],
+  "outbounds":[{"type":"socks","tag":"bale","server":"192.168.1.10","server_port":1080,"version":"5","network":"tcp"}],
+  "route":{"auto_detect_interface":true,"rules":[{"port":53,"action":"hijack-dns"},{"network":"udp","action":"reject"},{"ip_version":6,"action":"reject"}],"final":"bale"}
+}

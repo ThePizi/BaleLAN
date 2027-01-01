@@ -1,0 +1,22 @@
+BaleLAN   /   Windows x64 • 0.1 testing preview
+Independent companion to BaleVPN 2.1.2. No live Windows routing test yet.
+Extract the folder first. Run BaleLAN.exe. Keep BaleVPN.exe beside it.
+The launcher is unsigned. Verify the source and checksums before running.
+The upstream GUI may require Microsoft Edge WebView2.
+
+HOST  •  You have a friend with internet
+1. Use a private, trusted network. Open BaleVPN from the launcher. Sign in, select your friend as the server and connect. Both people must be mutual Bale contacts and the server must approve you. Keep BaleVPN open.
+2. For guests using the guest option below, share your Wi-Fi IPv4 address and SOCKS port (default 1080) privately. Windows Firewall may block incoming traffic. Only allow the required guest addresses on a private network. Do not turn the firewall off or allow access from the public internet.
+3. For an experimental router with no guest app, connect a dedicated downstream Ethernet adapter to a guest device or a separate access point in bridge mode. Do not connect this adapter to your existing home router or another DHCP server. Do not change sharing on a managed PC.
+4. Choose Prepare a sharing adapter. Approve only the verified sing-box component. Wait for the BaleLAN network adapter. Click Open network adapters. Open BaleLAN properties > Sharing. Enable Internet Connection Sharing and select the dedicated downstream adapter. Cancel if Windows proposes replacing an existing shared connection. Guests use automatic IP settings.
+5. Check the guest exit against your friend's connection and verify DNS. Disconnect BaleVPN and test again. Stop if traffic still works through the ordinary uplink. Disable sharing before stopping sing-box with Ctrl+C. Then disconnect BaleVPN. Closing the launcher alone does not stop these programs. Windows may retain changed adapter settings.
+
+GUEST  •  Someone on your trusted LAN is hosting
+Enter their private IPv4 address and SOCKS port. Choose Start guest VPN. Confirm the adapter request. Check the exit before use. To stop, press Ctrl+C in the sing-box console. No per-app setup. Do not run guest mode and host mode together on the same PC.
+
+LIMITS
+The network component is fetched once from SagerNet's GitHub release v1.14.13 and verified before extraction. To prepare offline, save the original sing-box-1.14.13-windows-amd64.zip in %LOCALAPPDATA%\BaleLAN. Settings and login state live there. Do not share that folder.
+BaleVPN's proxy listens on all IPv4 interfaces without authentication. Avoid public Wi-Fi. Windows Mobile Hotspot alone can share your ordinary connection. ICS DNS may use the host resolver. No Linux-style kill switch or automatic Wi-Fi hotspot. IPv4 TCP only. No UDP games or reliable calling. The host can see traffic metadata. Use HTTPS. See SAFETY.txt.
+
+فارسی
+فایل زیپ را استخراج کنید و BaleLAN.exe را اجرا کنید. برای میزبانی، از گزینهٔ اول وارد بله شوید و به سرور دوستتان وصل شوید. فقط در شبکهٔ خصوصی، نشانی محلی رایانه و پورت را به مهمان بدهید. مهمان در بخش Guest این دو مقدار را وارد می‌کند. هات‌اسپات عادی ویندوز ممکن است اینترنت مستقیم را به اشتراک بگذارد. برای اشتراک بدون برنامهٔ مهمان، روش آزمایشی بالا به کارت شبکهٔ جداگانه نیاز دارد. قبل از استفاده، مسیر اتصال را بررسی کنید.
